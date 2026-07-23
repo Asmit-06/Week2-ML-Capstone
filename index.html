@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Content Refresh Opportunity Scoring</title>
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Content Refresh Opportunity Scoring Using Machine Learning</h1>
+
+<p>
+Built on the FlyRank ML Internship Dataset
+</p>
+
+<p>
+Author: Asmit Chhotaray
+</p>
+
+</header>
+
+<div class="container">
+
+<section>
+
+<h2>Abstract</h2>
+
+<p>
+
+This project investigates how search performance data can identify webpages that should be refreshed. A machine learning model was developed using the anonymized FlyRank ML Internship dataset and compared against a rule-based baseline. Multiple content freshness and visibility signals were combined to generate ranked recommendations. The results demonstrate improved decision support compared to a simple scoring rule. The output is intended to help content editors prioritize refresh opportunities.
+
+</p>
+
+</section>
+
+<section>
+
+<h2>Introduction</h2>
+
+<p>
+
+Content becomes outdated over time, reducing its search visibility and user engagement. The objective of this project is to identify pages that should be refreshed first using historical search performance data. The final output is a ranked list of recommendations intended to support editorial decision-making.
+
+</p>
+
+</section>
+
+<section>
+
+<h2>Dataset</h2>
+
+<ul>
+
+<li>FlyRank ML Internship Dataset</li>
+
+<li>Anonymized search performance data</li>
+
+<li>No client names or URLs included</li>
+
+<li>Historical engagement and visibility metrics</li>
+
+<li>Public-safe dataset</li>
+
+</ul>
+
+</section>
+
+<section>
+
+<h2>Methodology</h2>
+
+<ul>
+
+<li>Baseline Rule-Based Scoring</li>
+
+<li>Decision Tree</li>
+
+<li>Grouped / Honest Validation Split</li>
+
+<li>Feature Engineering</li>
+
+<li>Leakage Checks</li>
+
+<li>Comparison against baseline</li>
+
+</ul>
+
+</section>
+
+<section>
+
+<h2>Results</h2>
+
+<table>
+
+<tr>
+<th>Method</th>
+<th>Metric</th>
+</tr>
+
+<tr>
+<td>Baseline Rule</td>
+<td>0.523333</td>
+</tr>
+
+<tr>
+<td>Machine Learning Model</td>
+<td>0.654000</td>
+</tr>
+
+</table>
+
+<h3 style="margin-top:30px;">Feature Importance</h3>
+
+<img src="figures/feature_importance.png" alt="Feature Importance">
+
+<h3 style="margin-top:30px;">Model Performance</h3>
+
+<img src="figures/model_results.png" alt="Model Results">
+
+</section>
+
+<section>
+
+<h2>Recommendations</h2>
+
+<table>
+
+<tr>
+
+<th>Priority</th>
+<th>Action</th>
+<th>Reason Code</th>
+
+</tr>
+
+<tr>
+
+<td>High</td>
+<td>Refresh Immediately</td>
+<td>STALE_HIGH_IMPRESSIONS</td>
+
+</tr>
+
+<tr>
+
+<td>Medium</td>
+<td>Manual Review</td>
+<td>DECLINING_CTR</td>
+
+</tr>
+
+<tr>
+
+<td>Low</td>
+<td>Monitor</td>
+<td>RECENTLY_UPDATED</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<section>
+
+<h2>Limitations</h2>
+
+<p>
+
+This analysis provides decision support rather than automated decisions. The results are observational and should not be interpreted as causal relationships. Human review remains necessary before taking action.
+
+</p>
+
+</section>
+
+<section>
+
+<h2>Reproducibility</h2>
+
+<p>
+
+The complete notebooks, code, and documentation are available in the GitHub repository.
+
+</p>
+
+<p>
+
+<a href="https://github.com/Asmit-06/flyrank-internship-ml">
+GitHub Repository
+</a>
+
+</p>
+
+</section>
+
+<section>
+
+<h2>Acknowledgements</h2>
+
+<p>
+
+Built on the
+<a href="https://flyrank.ai" target="_blank">
+FlyRank ML Internship Dataset
+</a>
+
+</p>
+
+</section>
+
+</div>
+
+<footer>
+
+<p>
+© 2026 Asmit Chhotaray
+</p>
+
+</footer>
+
+</body>
+</html>
