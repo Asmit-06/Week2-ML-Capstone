@@ -32,11 +32,8 @@ Author: Asmit Chhotaray
 <h2>Abstract</h2>
 
 <p>
-
-This project investigates how search performance data can identify webpages that should be refreshed. A machine learning model was developed using the anonymized FlyRank ML Internship dataset and compared against a rule-based baseline. Multiple content freshness and visibility signals were combined to generate ranked recommendations. The results demonstrate improved decision support compared to a simple scoring rule. The output is intended to help content editors prioritize refresh opportunities.
-
+This project investigates how anonymized search and content-performance data can help identify webpages that may benefit from a content refresh. Using the FlyRank ML Internship dataset, the analysis combines content freshness, search visibility, and engagement signals to identify potential refresh opportunities. A Decision Tree model was developed and compared with a rule-based baseline using the same evaluation data. The model achieved an accuracy of 0.654 compared with 0.523 for the baseline on the evaluation data. The resulting analysis is intended as decision support for prioritizing pages for human review, rather than as a causal explanation of search-engine behavior.
 </p>
-
 </section>
 
 <section>
@@ -44,9 +41,11 @@ This project investigates how search performance data can identify webpages that
 <h2>Introduction</h2>
 
 <p>
+Content teams may have many webpages that could potentially benefit from review, but reviewing every page with the same priority is inefficient. This project addresses the problem of identifying which pages should be considered first for a possible content refresh using observed search and content-performance data.
+</p>
 
-Content becomes outdated over time, reducing its search visibility and user engagement. The objective of this project is to identify pages that should be refreshed first using historical search performance data. The final output is a ranked list of recommendations intended to support editorial decision-making.
-
+<p>
+The unit of analysis is an individual content page, and the output is a ranked set of refresh recommendations. A human editor can use these recommendations to decide which pages deserve further investigation. The cost of a wrong recommendation is that an editor may spend time reviewing or changing a page that does not require attention, so the model is treated as decision support rather than an automatic publishing decision.
 </p>
 
 </section>
@@ -165,6 +164,10 @@ Content becomes outdated over time, reducing its search visibility and user enga
 </tr>
 
 </table>
+
+  <p>
+These recommendations are intended to help content editors prioritize their review workload. A high-priority page should be investigated first rather than automatically rewritten. Editors should consider the page's content quality, search intent, recent changes, and other context before taking action.
+</p>
 
 </section>
 
